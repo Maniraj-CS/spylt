@@ -63,11 +63,11 @@ function Hero() {
 					isTablate ? (
 						<>
         {
-									isMobile && <img src="/images/hero-bg.png" className="absolute botton-40 size-full object-cover"></img>
+									isMobile && <img src="images/hero-bg.png" className="absolute botton-40 size-full object-cover"></img>
 								}
-        <img src="/images/hero-img.png" className="absolute bottom-0 left-1/2 -translate-x-1/2 object-auto"></img>
+        <img src="images/hero-img.png" className="absolute bottom-0 left-1/2 -translate-x-1/2 object-auto"></img>
 						</>
-					) : <video src="/videos/hero-bg.mp4"
+					) : <video src="videos/hero-bg.mp4"
 						className="absolute inset-0 w-full h-full object-cover" autoPlay muted playsInline></video>
 
 				}

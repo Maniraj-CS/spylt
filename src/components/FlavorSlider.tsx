@@ -67,12 +67,12 @@ const FlavorSlider = () => {
 						<div key={i}
 							className={`relative z-30 lg:w-[50vw] w-96 lg:h-[70vh] md:w-[90vw] md:h-[50vh] h-80 flex-none ${flb.rotation}`}
 						>
-							<img src={`/images/${flb.color}-bg.svg`} alt={flb.name} className="absolute bottom-0" />
+							<img src={`images/${flb.color}-bg.svg`} alt={flb.name} className="absolute bottom-0" />
 
-							<img src={`/images/${flb.color}-drink.webp`} alt=""
+							<img src={`images/${flb.color}-drink.webp`} alt=""
 								className="drinks" />
 
-							<img src={`/images/${flb.color}-elements.webp`} alt=""
+							<img src={`images/${flb.color}-elements.webp`} alt=""
 								className="elements" />
 
 							<h1>{flb.name}</h1>
